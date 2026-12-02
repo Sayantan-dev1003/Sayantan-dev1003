@@ -3,11 +3,9 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1200&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Distributed+%26+Event-Driven+Architectures;Go+%7C+Python+%7C+TypeScript+%7C+C%2B%2B;Cloud%2C+DevOps+%26+Applied+AI" alt="Typing SVG" />
 </p>
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=Sayantan-dev1003&color=blue&style=flat-square" alt="Profile Views" />
 </p>
-
----
 
 ## 👨‍💻 About Me
 
